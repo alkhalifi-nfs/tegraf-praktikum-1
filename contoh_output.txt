@@ -1,0 +1,106 @@
+=== Largest Monotonically Increasing Subsequence (Tree) ===
+
+Masukkan deret (pisah spasi/koma, Enter = contoh slide): 
+Deret: [4, 1, 13, 7, 0, 2, 8, 11, 3]
+Tampilkan tree? (y/n): y
+(root)
+    4
+        13
+        7
+            8
+                11
+            11
+        8
+            11
+        11
+    1
+        13
+        7
+            8
+                11
+            11
+        2
+            8
+                11
+            11
+            3
+        8
+            11
+        11
+        3
+    13
+    7
+        8
+            11
+        11
+    0
+        2
+            8
+                11
+            11
+            3
+        8
+            11
+        11
+        3
+    2
+        8
+            11
+        11
+        3
+    8
+        11
+    11
+    3
+
+Panjang subsequence terpanjang: 4
+1. [4, 7, 8, 11]
+2. [1, 7, 8, 11]
+3. [1, 2, 8, 11]
+4. [0, 2, 8, 11]
+
+Coba deret lain? (y/n): y
+
+Masukkan deret (pisah spasi/koma, Enter = contoh slide): 1 2 2 3
+Deret: [1, 2, 2, 3]
+Tampilkan tree? (y/n): y
+(root)
+    1
+        2
+            3
+        2
+            3
+        3
+    2
+        3
+    2
+        3
+    3
+
+Panjang subsequence terpanjang: 3
+1. [1, 2, 3]
+
+Coba deret lain? (y/n): y
+
+Masukkan deret (pisah spasi/koma, Enter = contoh slide): 5 4 3
+Deret: [5, 4, 3]
+Tampilkan tree? (y/n): n
+
+Panjang subsequence terpanjang: 1
+1. [5]
+2. [4]
+3. [3]
+
+Coba deret lain? (y/n): y
+
+Masukkan deret (pisah spasi/koma, Enter = contoh slide): 1 a 3
+Input salah, masukkan bilangan bulat saja.
+
+Masukkan deret (pisah spasi/koma, Enter = contoh slide): -3, 5 -1,2
+Deret: [-3, 5, -1, 2]
+Tampilkan tree? (y/n): n
+
+Panjang subsequence terpanjang: 3
+1. [-3, -1, 2]
+
+Coba deret lain? (y/n): n
